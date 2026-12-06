@@ -3570,7 +3570,7 @@ msgstr "必须以一个颜色结尾"
 #: builtin/blame.c config.c remote.c
 #, c-format
 msgid "missing value for '%s'"
-msgstr "%s 的取值缺失"
+msgstr "'%s' 的取值缺失"
 
 #: builtin/blame.c diff.c merge-ort.c transport.c
 #, c-format
