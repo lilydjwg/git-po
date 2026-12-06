@@ -10712,7 +10712,7 @@ msgstr "挤压 %s (%s) 将覆盖 'squash!' 提交说明，请使用 '--edit' 合
 #: builtin/history.c
 #, c-format
 msgid "cannot squash %s (%s) that does not target base commit without '--edit'"
-msgstr "未使用 '--edit' 时，无法挤压未以基础提交为目标的 %s (%s)"
+msgstr "未使用 '--edit' 时，无法挤压未以基线提交为目标的 %s (%s)"
 
 #: builtin/history.c
 #, c-format
